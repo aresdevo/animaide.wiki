@@ -1,4 +1,3 @@
-# Animaide 1.0.1
 
 >#### New in this version:
 >
